@@ -1,0 +1,40 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'app.dailyglance'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'app.dailyglance'
+        minSdk 26
+        targetSdk 34
+        versionCode 6
+        versionName '1.6'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            // Sideloaded over ADB like the launcher: signed with the same debug key.
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // Plain-Java OkHttp: CalDAV needs PROPFIND and REPORT, which HttpURLConnection refuses.
+    implementation 'com.squareup.okhttp3:okhttp:3.14.9'
+}

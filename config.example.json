@@ -1,0 +1,79 @@
+{
+  "location": {
+    "name": "New York",
+    "latitude": 40.7128,
+    "longitude": -74.006
+  },
+  "units": "fahrenheit",
+  "slide_seconds": 30,
+  "icloud": {
+    "apple_id": "",
+    "app_password": ""
+  },
+  "art": {
+    "styles": [
+      "Cubism",
+      "Pop Art",
+      "Surrealism",
+      "Abstract Expressionism",
+      "Abstraction",
+      "Modernism",
+      "Bauhaus",
+      "Expressionism",
+      "Post-Impressionism"
+    ],
+    "year_from": 1880,
+    "include_copyrighted": true
+  },
+  "rules": {
+    "work_days": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "work_start": "08:00",
+    "work_end": "17:00",
+    "us_federal_holidays": true,
+    "extra_holidays": [],
+    "dates_off": [],
+    "pto_calendars": [],
+    "pto_keywords": [
+      "PTO",
+      "Vacation",
+      "Out of Office",
+      "OOO",
+      "Day Off"
+    ],
+    "force_profile": ""
+  },
+  "profiles": {
+    "work": {
+      "photos": "work",
+      "art": false,
+      "art_per_photo": 2,
+      "calendars": [],
+      "show_weather": true,
+      "show_events": true,
+      "show_reminders": true
+    },
+    "home": {
+      "photos": "family",
+      "art": false,
+      "art_per_photo": 2,
+      "calendars": [],
+      "show_weather": true,
+      "show_events": true,
+      "show_reminders": true
+    }
+  },
+  "countdowns": {
+    "calendars": [
+      "Family"
+    ],
+    "days": 60,
+    "birthdays": true,
+    "birthday_group": ""
+  }
+}

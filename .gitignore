@@ -1,0 +1,9 @@
+# your settings and Apple sign-in never leave your computer
+config.json
+screensaver-before.txt
+*.apk
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+.DS_Store
